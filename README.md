@@ -12,7 +12,6 @@
 
 | Not indexed type-3 | 
 | :--- |
-| [https://github.com/24-blog/foreign](https://github.com/24-blog/foreign-coexistence) |
 | https://github.com/24-blog/solf |
 | https://github.com/24-blog/post-search |
 
