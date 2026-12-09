@@ -18,7 +18,6 @@
 
 | Not indexed type-4| 
 | :--- |
-| https://github.com/24-blog/demo |
 | https://github.com/24-blog/pages |
 
 | Not indexable |
