@@ -1,4 +1,4 @@
-## ALL WORKs 30/39
+## ALL WORKs (30/39)
 ### Indexing Status
 
 | Not indexed type-1 | 
