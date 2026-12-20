@@ -28,6 +28,6 @@
 
 
 > [!IMPORTANT]
-> The total on line 398 must be updated manually.
+> The total on line 403 must be updated manually.
 >
 > 🔒️This doesn't count.
