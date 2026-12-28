@@ -1,4 +1,4 @@
-## ALL WORKs (32/40)
+## ALL WORKs (32/41)
 ### Indexing Status
 
 | Not indexed type-1 | 
@@ -9,6 +9,7 @@
 | Not indexed type-2 | 
 | :--- |
 | https://github.com/24-blog/solf |
+| https://github.com/24-blog/parks |
 | https://github.com/24-blog/post-search |
 
 | Not indexed type-3 | 
