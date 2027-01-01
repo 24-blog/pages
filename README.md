@@ -3,10 +3,10 @@
 
 | Not indexed | 
 | :--- |
+| https://github.com/24-blog/demo |
 | https://github.com/24-blog/solf |
 | https://github.com/24-blog/parks |
 | https://github.com/24-blog/post-search |
-| https://github.com/24-blog/demo |
 | [https://github.com/24-blog/codepen](https://github.com/24-blog/codepen-archive) |
 
 | Not indexable |
